@@ -5,7 +5,7 @@ You don't just need a developer — you need someone who understands how to ship
 
 I'm a **Senior Full Stack Engineer** with deep expertise in building modern SaaS applications from the ground up. My sweet spot is where intelligent systems meet great user experience — architecting backends that power **LLM and AI agent workflows**, designing clean **React frontends**, and wiring everything together with robust APIs that perform under pressure.
 
-Over the course of my career, I've worked across the full product lifecycle — from initial architecture through production deployment. I've built AI-integrated platforms leveraging **OpenAI, LangChain, and AI agent frameworks**; developed scalable **REST APIs with FastAPI and Django**; delivered responsive **Next.js frontends**; and deployed production infrastructure on **AWS with Docker and DevOps best practices**.
+Throughout my career, I've worked across the full software development lifecycle, from solution architecture and system design to development, deployment, and continuous optimization. I specialize in building enterprise software, **agentic AI systems, autonomous AI agents, and AI-powered automation**. My expertise includes **AI agent orchestration, MCP, multi-agent architectures, AI coding agents, LLM evaluation, and enterprise integrations** across Salesforce, HubSpot, Agentforce, and MuleSoft. I also bring strong software engineering experience in scalable API development, modern web applications, cloud infrastructure, and DevOps, delivering reliable, production-ready solutions.
 
 I work well with early-stage startups who need a technical co-pilot as much as a coder, and with established teams who need a senior engineer who can hit the ground running without hand-holding.
 
